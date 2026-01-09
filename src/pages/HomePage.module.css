@@ -1,0 +1,48 @@
+.container {
+  width: 100%;
+  max-width: 1400px; 
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: #141414; 
+}
+
+.pageTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #ffffff; 
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+}
+.controls {
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.loadMoreBtn {
+  background-color: #e50914; 
+  color: white;              
+  padding: 12px 30px;        
+  border: none;              
+  border-radius: 4px;        
+  font-size: 1rem;           
+  font-weight: bold;        
+  cursor: pointer;           
+  transition: background 0.2s; 
+}
+
+.loadMoreBtn:hover:not(:disabled) {
+  background-color: #b20710; 
+}
+
+.loadMoreBtn:disabled {
+  background-color: #333;    
+  color: #777;               
+  cursor: not-allowed;       
+}
+

@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center; 
+  padding: 20px 0;
+}
+
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+.genreBtn {
+  padding: 10px 20px;
+  margin-bottom: 15px;
+  margin-right: 5px;
+  background-color: #2a2a2a; 
+  color: #efefef;
+  border: 1px solid #333;
+  border-radius: 30px;      
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.genreBtn:hover {
+  background-color: #444;
+  border-color: #e50914;    
+}
+
+.active {
+  background-color: #e50914; 
+  border-color: #e50914;
+  color: white;
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.4);
+}
